@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | The Melt Ritual</title>
+<meta name="description" content="Shop handmade soaps, herbal haircare, scented candles, candle bouquets and concrete décor from The Melt Ritual.">
+<meta name="theme-color" content="#F8F5EF">
+<link rel="icon" href="assets/logo/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="pt" id="pageCurtain" aria-hidden="true"><div class="pl"></div><div class="pr"></div><div class="mark">The Melt Ritual</div></div>
+<noscript><style>.pt{display:none}</style></noscript>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce">Handmade in small batches. Order on the site, or message us on <a href="https://www.instagram.com/themeltritual.co/" target="_blank" rel="noopener">Instagram</a>.</div>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="The Melt Ritual, home">
+      <img class="brand-logo" src="assets/logo/logo.jpg" alt="The Melt Ritual logo" width="56" height="56">
+      <span class="brand-name">The Melt Ritual<small>Handmade self-care</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main"><a class="link" href="index.html">Home</a><a class="link" href="shop.html" aria-current="page">Shop</a><a class="link" href="story.html">Our Story</a><a class="link" href="contact.html">Contact &amp; Reviews</a></nav>
+    <div class="header-actions">
+      <button type="button" class="cart-btn" data-open-cart aria-label="Open cart">Cart <span class="cart-count">0</span></button>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <p class="kicker">The collection</p>
+  <h1>Shop The Melt Ritual</h1>
+  <p class="lead">Soaps, hair care, candles and décor, all handmade. Tap a photo to see more pictures of a product.</p>
+</div></section>
+<section class="section" style="padding-top:2rem"><div class="wrap">
+  <div class="note-bar">Add your picks to the cart and send us the order by email or Instagram. We reply to confirm the price, delivery and payment.</div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter by category"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+<section class="section alt"><div class="wrap center">
+  <h2>Looking for something custom?</h2>
+  <p class="lead" style="margin-top:1rem">Candle colours, bouquets and décor can be made to order. Tell us your idea.</p>
+  <div class="btn-row" style="justify-content:center"><a class="btn" href="https://www.instagram.com/themeltritual.co/" target="_blank" rel="noopener">Message on Instagram</a></div>
+</div></section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="brand-name">The Melt Ritual</p>
+        <p style="margin-top:.8rem">Handmade skincare, herbal haircare, handcrafted candles and décor, created to turn everyday moments into meaningful rituals.</p>
+      </div>
+      <div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="story.html">Our Story</a></li><li><a href="contact.html">Contact &amp; Reviews</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li><a href="mailto:themeltritualco@gmail.com">themeltritualco@gmail.com</a></li><li><a href="https://www.instagram.com/themeltritual.co/" target="_blank" rel="noopener">Instagram: @themeltritual.co</a></li></ul></div>
+    </div>
+    <p class="fine">© 2026 The Melt Ritual. All rights reserved. Website built as a Web Development final project, with the owner’s permission.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="https://www.instagram.com/themeltritual.co/" target="_blank" rel="noopener">Instagram</a>
+  <a href="mailto:themeltritualco@gmail.com">Email</a>
+  <button type="button" data-open-cart>Cart <span class="cart-count">0</span></button>
+</nav>
+<button type="button" class="totop" id="toTop" aria-label="Back to top">↑</button>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Your cart">
+  <header><h2>Your cart</h2><button type="button" class="icon-btn" id="closeCart" aria-label="Close cart">×</button></header>
+  <div class="items" id="cartItems"></div>
+  <footer><p id="cartNote"></p><button type="button" class="btn" id="checkoutBtn">Place order</button></footer>
+</aside>
+<div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="panel">
+    <div style="display:flex;justify-content:space-between;align-items:start"><h2 id="coTitle">Place your order</h2><button type="button" class="icon-btn" id="closeModal" aria-label="Close">×</button></div>
+    <p class="muted">Tell us where to deliver. Then send the order to us by email or Instagram, and we will reply to confirm price, delivery and payment.</p>
+    <form class="form" id="orderForm" style="margin-top:1.2rem">
+      <div class="field"><label for="o_name">Your name</label><input id="o_name" required autocomplete="name"></div>
+      <div class="field"><label for="o_phone">Phone number</label><input id="o_phone" type="tel" required autocomplete="tel"></div>
+      <div class="field"><label for="o_addr">Delivery address with pincode</label><textarea id="o_addr" required autocomplete="street-address"></textarea></div>
+      <div class="field"><label for="o_notes">Notes (optional)</label><input id="o_notes"><p class="hint">For example: preferred scent, colour or a gift message.</p></div>
+      <button class="btn" type="submit">Review my order</button>
+    </form>
+    <div class="step2" id="step2">
+      <h3>Your order</h3>
+      <div class="summary" id="orderPreview"></div>
+      <button type="button" class="btn" id="sendEmail">Send order by email</button>
+      <button type="button" class="btn ghost" id="sendInsta">Copy order and open Instagram</button>
+      <button type="button" class="btn ghost" id="copyOrder">Copy order only</button>
+      <p class="hint muted" style="font-size:.9rem">Your order is only sent when you press send in your email app or Instagram.</p>
+    </div>
+  </div>
+</div>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button type="button" class="x" id="lbClose" aria-label="Close photos">×</button>
+  <button type="button" class="nav-btn prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <img id="lbImg" alt="">
+  <button type="button" class="nav-btn next" id="lbNext" aria-label="Next photo">›</button>
+  <p class="cap" id="lbCap"></p>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/reviews.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
